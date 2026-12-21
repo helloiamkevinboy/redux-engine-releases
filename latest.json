@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "",
-  "notes": "Fixed blueprint drag-and-drop and hierarchy reparenting. Added built-in Random helpers. Invited collaborators can get 1.1.4 from the private Redux updates repository."
+  "notes": "Drag blueprints directly into GameObject fields. Redux saves the asset reference and Instantiate spawns a linked copy. Invited collaborators can download 1.1.5 from the private Redux updates repository."
 }
