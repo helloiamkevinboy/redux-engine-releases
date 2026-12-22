@@ -1,5 +1,5 @@
 {
-    "version":  "1.2.0",
+    "version":  "1.3.0",
     "url":  "",
-    "notes":  "The Hub can now update itself, baked lighting is better and faster, plus optional ray tracing, Redux Forge, a bigger Unity import and Snap To Surface."
+    "notes":  "Alot of new stuff: an all new visual script editor, make your own Studio plugins, autocomplete in the Script Editor, imported models with their materials and bones, better baked lighting, drawing shapes in Redux Forge, Gorilla-style hand movement and alot of fixes."
 }
